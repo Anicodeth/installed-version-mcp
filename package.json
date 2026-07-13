@@ -1,0 +1,55 @@
+{
+  "name": "installed-version-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that grounds coding agents on the dependency versions ACTUALLY installed in the current project — read from the lockfile and node_modules — so they stop coding against a blend of every version.",
+  "type": "module",
+  "bin": {
+    "installed-version-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "installed-version",
+    "lockfile",
+    "node_modules",
+    "coding-agent",
+    "grounding",
+    "npm"
+  ],
+  "author": "Anicodeth",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anicodeth/installed-version-mcp.git"
+  },
+  "homepage": "https://github.com/Anicodeth/installed-version-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Anicodeth/installed-version-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "semver": "^7.6.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/semver": "^7.5.8",
+    "typescript": "^5.6.0"
+  }
+}
